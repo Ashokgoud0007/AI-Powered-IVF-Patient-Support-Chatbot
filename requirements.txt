@@ -1,0 +1,42 @@
+# Database
+psycopg2-binary
+pgvector
+
+# Core ML dependencies (install in this order)
+numpy
+scipy
+scikit-learn
+
+# PyTorch CPU version
+torch
+torchvision
+torchaudio
+
+# Transformers ecosystem
+tokenizers
+safetensors
+huggingface-hub
+transformers
+sentence-transformers
+
+# Data processing
+pandas
+tqdm
+
+# Web Frameworks
+flask
+flask-cors
+python-dotenv
+pydantic
+fastapi
+uvicorn
+streamlit
+
+# LLM Integration
+requests
+ollama
+# Optional but recommended
+nltk
+beautifulsoup4
+# Translation and OpenAI
+googletrans
