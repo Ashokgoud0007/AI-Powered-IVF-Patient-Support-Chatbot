@@ -1,4 +1,4 @@
-# 🤱 AI-Powered IVF Clinic Chatbot
+# 🤱 AI-Powered IVF Patient Support Chatbot
 
 An intelligent RAG (Retrieval-Augmented Generation) chatbot for IVF clinics that answers patient questions using your existing PostgreSQL database and Llama AI.
 
@@ -156,3 +156,4 @@ Powered by: Llama AI + PostgreSQL + Sentence Transformers
 ## Support
 
 For issues or questions, please create an issue in the repository.
+
